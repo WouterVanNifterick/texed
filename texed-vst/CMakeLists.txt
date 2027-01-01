@@ -90,7 +90,7 @@ juce_add_plugin(Texed
     # be installed side by side and a host cannot confuse their states.
     PLUGIN_MANUFACTURER_CODE Wvnf
     PLUGIN_CODE Txed
-    FORMATS VST3 Standalone
+    FORMATS VST3 AU Standalone
     PRODUCT_NAME "Texed"
     DESCRIPTION "Multi-timbral FM synthesizer"
     VST3_CATEGORIES Instrument Synth

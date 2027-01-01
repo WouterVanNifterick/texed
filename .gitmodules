@@ -1,0 +1,3 @@
+[submodule "texed-vst/libs/JUCE"]
+	path = texed-vst/libs/JUCE
+	url = https://github.com/juce-framework/JUCE.git

@@ -110,7 +110,7 @@ bool webViewRuntimeAvailable() {
 std::optional<juce::WebBrowserComponent::Resource> lookupWebAsset(const juce::String& url) {
     // Megabytes of .syx, so the library is installed beside the plugin rather
     // than embedded. Checked first: it owns the whole /library/ prefix.
-    if (url.startsWith("/library/")) return lookupLibraryAsset(url);
+    if (url.startsWith("/texed/library/")) return lookupLibraryAsset(url);
 
 #ifdef TEXED_LIVE_DIST
     if (auto live = lookupLiveDistAsset(url)) return live;

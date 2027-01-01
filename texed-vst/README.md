@@ -39,6 +39,13 @@ that needs an elevated shell.
 Re-run the configure step after rebuilding the UI: the bundle is globbed at
 configure time.
 
+### Installing the Audio Unit component
+To add the AU to your Mac's component library:
+
+```sh
+sudo cp -r texed-vst/build/Texed_artefacts/AU/Texed.component /Library/Audio/Plug-Ins/Components/
+```
+
 ### Developing the UI against the plugin
 
 One script runs `vite build --watch`, points the WebView at the live

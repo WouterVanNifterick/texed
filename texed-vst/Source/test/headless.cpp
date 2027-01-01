@@ -67,7 +67,7 @@ juce::MidiBuffer performance(int part, int param, int value) {
 void checkEditorConnects(juce::AudioProcessor& p) {
     // Windows only: this needs a real WebView, and the GTK one CI would use has
     // no working renderer in a container.
-    if (!JUCE_WINDOWS || !texed::webViewRuntimeAvailable()) {
+    if (!texed::webViewRuntimeAvailable()) {
         std::cout << "  skip  no WebView runtime" << std::endl;
         return;
     }
